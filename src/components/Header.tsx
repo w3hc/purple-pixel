@@ -170,13 +170,13 @@ export default function Header() {
             transform={`translateX(-${leftSlideValue}px)`}
             transition="transform 0.5s ease-in-out"
           >
-            <Flex align="center" gap={3}>
+            {/* <Flex align="center" gap={3}>
               <Link href="/">
                 <Heading as="h3" size="md" textAlign="center">
                   Underground
                 </Heading>
               </Link>
-            </Flex>
+            </Flex> */}
           </Box>
 
           <Flex
@@ -187,7 +187,7 @@ export default function Header() {
           >
             {!isAuthenticated ? (
               <Flex align="center" gap={3}>
-                <Text
+                {/* <Text
                   fontSize="sm"
                   color="gray.300"
                   cursor="pointer"
@@ -195,8 +195,8 @@ export default function Header() {
                   onClick={onOpen}
                 >
                   Register
-                </Text>
-                <Button
+                </Text> */}
+                {/* <Button
                   bg="#8c1c84"
                   color="white"
                   _hover={{
@@ -209,16 +209,16 @@ export default function Header() {
                   size="sm"
                 >
                   {t.common.login}
-                </Button>
+                </Button> */}
               </Flex>
             ) : (
               <>
-                <Box>
+                {/* <Box>
                   <Text fontSize="sm" color="gray.300">
                     {user?.displayName || user?.username}
                   </Text>
-                </Box>
-                <Button
+                </Box> */}
+                {/* <Button
                   bg="#8c1c84"
                   color="white"
                   _hover={{
@@ -229,7 +229,7 @@ export default function Header() {
                   ml={4}
                 >
                   {t.common.logout}
-                </Button>
+                </Button> */}
               </>
             )}
             <Menu>
@@ -253,13 +253,13 @@ export default function Header() {
                 </Link>
               </MenuList>
             </Menu>
-            <LanguageSelector />
+            {/* <LanguageSelector /> */}
           </Flex>
         </Flex>
       </Box>
 
       {/* Registration Modal */}
-      <Modal isOpen={isOpen} onClose={handleModalClose} isCentered>
+      {/* <Modal isOpen={isOpen} onClose={handleModalClose} isCentered>
         <ModalOverlay bg="blackAlpha.600" />
         <ModalContent bg="gray.800" color="white">
           <ModalHeader>Register New Account</ModalHeader>
@@ -327,7 +327,7 @@ export default function Header() {
             </Button>
           </ModalFooter>
         </ModalContent>
-      </Modal>
+      </Modal> */}
     </>
   )
 }
